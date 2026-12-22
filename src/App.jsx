@@ -323,7 +323,7 @@ function App() {
               <ResumeLink className="resume-action rounded-full border border-lavender-line px-5 py-3 text-sm font-medium hover:bg-gallery" />
               <SocialLinks className="hero-social" />
             </div>
-            <p className="hero-location flex items-center gap-2 text-sm text-muted-ink"><Icon name="location" />Myanmar · Thailand</p>
+            <p className="hero-location flex items-center gap-2 text-sm text-muted-ink"><Icon name="location" />Thailand</p>
           </div>
           <a className="hero-scroll" href="#education" onClick={(event) => handleLink(event, 'education')} aria-label="Scroll to education"><Icon name="down" className="size-5" /></a>
         </section>
