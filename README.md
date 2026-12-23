@@ -7,7 +7,6 @@ Built with React, Tailwind CSS and Vite. The site features a responsive lavender
 ## Featured projects
 
 - [HiddenFeast](https://hiddenfeast.vercel.app/) — Recipe discovery and pantry-based recommendations.
-- [Happiness Tracker](https://my-happiness-tracker-ten.vercel.app/) — Interactive mood journal with monthly tree growth, LocalStorage and Excel export.
 - [Taste of Mandalay](https://taste-of-mandalay.vercel.app/) — Responsive website showcasing Mandalay cuisine and culture.
 - [Beauty Shopping App](https://github.com/Emerald1302/beauty) — Flutter mobile shopping application with an Express and MySQL backend.
 

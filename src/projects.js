@@ -10,10 +10,6 @@ import perfume from './assets/projects/beauty-perfume.webp'
 import hiddenfeastScreen from './assets/interfaces/hiddenfeast-home.jpg'
 import mandalayScreen from './assets/interfaces/mandalay-home.jpg'
 import beautyScreen from './assets/interfaces/beauty-products.jpg'
-import happinessTree from './assets/projects/happiness-tree.jpg'
-import happinessJournal from './assets/projects/happiness-journal.jpg'
-import happinessCalendar from './assets/projects/happiness-calendar.jpg'
-import happinessScreen from './assets/interfaces/happiness-home.jpg'
 
 export const projects = [
   {
@@ -40,32 +36,6 @@ export const projects = [
       { src: padKraPao, alt: 'Thai Pad Kra Pao' },
       { src: hiddenMohinga, alt: 'Myanmar Mohinga' },
       { src: charSiu, alt: 'Chinese Char Siu' },
-    ],
-  },
-  {
-    id: 'happiness-tracker',
-    name: 'Happiness Tracker',
-    type: 'web',
-    repository: 'https://github.com/Emerald1302/my-happiness-tracker',
-    repositoryLabel: 'GitHub',
-    category: 'Interactive frontend web app',
-    cardDescription: 'Turn daily mood check-ins and reflections into a growing garden of happiness trees.',
-    description: 'An interactive mood journal with illustrated tree growth, monthly progress and a calendar of personal reflections.',
-    contribution: 'Built responsive mood tracking, animated tree stages, persistent monthly records and offline Excel export. Verified 31 automated tests.',
-    interface: {
-      src: happinessScreen,
-      alt: 'Happiness Tracker dashboard with a growing tree, mood options and reflection form',
-      caption: 'The deployed Happiness Tracker interface with fictional demonstration entries.',
-    },
-    stack: ['HTML', 'CSS', 'JavaScript', 'LocalStorage'],
-    highlight: '31 automated tests',
-    status: 'Completed',
-    link: 'https://my-happiness-tracker-ten.vercel.app/',
-    linkLabel: 'Live demo',
-    images: [
-      { src: happinessTree, alt: 'Original illustrated happiness tree in the tracker' },
-      { src: happinessJournal, alt: 'Mood check-in and daily journal interface' },
-      { src: happinessCalendar, alt: 'Monthly calendar showing sample mood check-ins' },
     ],
   },
   {
